@@ -66,3 +66,4 @@ Let's take a tour of the website, it's functionalities, it's purpose etc.
 2. Contact Us Page
 3. About Us Page
 4. Filters Page
+5. FAQ Page
