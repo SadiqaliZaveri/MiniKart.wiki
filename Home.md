@@ -60,7 +60,7 @@ Let's take a tour of the website, it's functionalities, it's purpose etc.
     * Spring Security
     * Spring Webflow
     
-### ScreenShots
+### ScreenShots & Information
     
 ### 1. Home Page
 <p align="center">
@@ -86,3 +86,36 @@ The Filters Page shows specific products to the user upon user interaction with 
 <p align="center">
 <img src="https://github.com/SadiqaliZaveri/MiniKart/blob/master/MiniKart/ScreensShots/faq.png"/></p>
 The Frequently Asked Questions page addresses the most commonly asked questions by customers when shopping online.
+
+### 6. Product Page
+<p align="center">
+<img src="https://github.com/SadiqaliZaveri/MiniKart/blob/master/MiniKart/ScreensShots/productfullview.png"/></p>
+The Product Page shows the product image and all the other information of that particular product along with the option to select quantity / add to cart / buy now.
+
+### 6. Admin Page
+<p align="center">
+<img src="https://github.com/SadiqaliZaveri/MiniKart/blob/master/MiniKart/ScreensShots/admin1.png"/>
+<img src="https://github.com/SadiqaliZaveri/MiniKart/blob/master/MiniKart/ScreensShots/admin2.png"/></p>
+The Admin Page/Panel is used to control the website. You can manipulate the Category/Subcategory/Today's Message/Products/Suppliers data and also enable or disable a particular user from logging in the website. 
+
+### 7. Functionality Explanation
+<p align="center">
+<img src="https://github.com/SadiqaliZaveri/MiniKart/blob/master/MiniKart/ScreensShots/Functionality.png"/></p>
+
+  * Search - 
+
+    The search function automatically checks while the user fills the search bar if that specific subcategory is available
+    It shows a list to the user to select from. The user may also search for a product / category etc.
+
+  * Add To Cart - 
+    
+    The add to cart function will add the product to the cart. If pressed from the home page the quantity will be 1 otherwise the user may select the quantity if on that specific product page.
+
+  * Buy Now - 
+
+    The buy now function will add 1 quantity of the product to your cart and show you only that product to checkout immediately regardless of how many products you have in your cart. 
+
+  * Add To WishList -
+
+   The wishlist is used to store a list of the products that the user would like for future reference. You may add the product from the wishlist directly to your cart.
+    
